@@ -32,11 +32,11 @@ class Subject {
         this.subjectName = name;
     }
 
-    public void printInfo() {
-        ;
-        System.out.println("Name   : " + subjectName);
-        System.out.println("Credit : " + creditHours);
-        System.out.println("Program: " + PROGRAM_NAME);
+    @Override
+    public String toString() {
+        return "Name   : " + subjectName + "\n" +
+                "Credit : " + creditHours + "\n" +
+                "Program: " + PROGRAM_NAME;
     }
 }
 
@@ -50,9 +50,7 @@ class Lab6Ex1 {
         System.out.println("Credit Hours: " + se.getCreditHours());
 
         System.out.println();
-
-        se.printInfo();
-
+        System.out.println(se);
         System.out.println();
 
         try {
